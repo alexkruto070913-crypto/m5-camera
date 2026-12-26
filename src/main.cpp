@@ -14,6 +14,7 @@
 #define HAS_IMAGE
 
 M5Canvas canvas(&M5.Display);
+extern volatile bool btConnected;
 
 struct State {
   String res = "--", fps = "--", stab = "--", zoom = "--", mem = "--", temp = "--";
