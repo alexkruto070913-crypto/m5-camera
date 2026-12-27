@@ -26,6 +26,7 @@ const int lights[] = {30, 70, 160};
 uint32_t act = 0, ackAt = 0;
 int vm = 0, ql = 1, th = 0, br = 1, row = 0;
 Preferences prefs;
+void dots(int n, int cur);
 
 // уровни MIN / MED / MAX
 const char* levels[] = {"MIN", "MED", "MAX"};
